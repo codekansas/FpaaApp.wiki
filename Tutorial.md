@@ -7,7 +7,7 @@
  - Ubuntu: `sudo apt-get install git`
  - Mac: `sudo easy_install git`
  - [Windows](https://git-scm.com/download/win)
-3. [Enable developer mode on your device](http://www.syncios.com/blog/enable-developer-optionsusb-debugging-mode-on-devices-with-android-4-2-jelly-bean/). This is necessary in order to run the app on your tablet.
+3. [Enable developer mode on your device](http://www.syncios.com/blog/enable-developer-optionsusb-debugging-mode-on-devices-with-android-4-2-jelly-bean/). This is necessary in order to run the app on your tablet. See [instructions below](#troubleshooting) for how to enable on the Nexus 7.
 
 ### Download the Repository
 1. In the command line, clone this project into the desired directory: `cd /your/directory/; git clone https://github.com/codekansas/FpaaApp`
@@ -22,6 +22,10 @@
 
 ### Troubleshooting
 - Make sure that you downloaded the correct SDK for Lollipop or Marshmallow: `SDK Manager > Select all downloaded > Apply` then reopen the project to make changes.
+- To enable developer options on the Nexus 7:
+  - Go to the settings menu, and scroll down to "About phone." Tap it.
+  - Scroll down to the bottom again, where you see "Build number." (Your build number may vary from ours here.)
+  - Tap it seven (7) times.
 
 ## Running your own Programs
 
