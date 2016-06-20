@@ -20,7 +20,7 @@
 3. When you next build the project and run on your Android device, the programming files for your board will be downloaded from the location you specified, then programmed accordingly.
 
 ### Troubleshooting
-- Make sure that you downloaded the correct SDK for Lollipop or Marshmallow: `SDK Manager > Select all downloaded > Apply`
+- Make sure that you downloaded the correct SDK for Lollipop or Marshmallow: `SDK Manager > Select all downloaded > Apply` then reopen the project to make changes.
 
 ## Running your own Programs
 
