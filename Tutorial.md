@@ -24,7 +24,7 @@
 - Make sure that you downloaded the correct SDK for Lollipop or Marshmallow: `SDK Manager > Select all downloaded > Apply` then reopen the project to make changes.
 - To enable developer options on the Nexus 7:
   - Go to the settings menu, and scroll down to "About phone." Tap it.
-  - Scroll down to the bottom again, where you see "Build number." (Your build number may vary from ours here.)
+  - Scroll down to the bottom again, where you see "Build number."
   - Tap it seven (7) times.
 
 ## Running your own Programs
