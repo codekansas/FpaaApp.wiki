@@ -2,7 +2,7 @@
 
 ### Installation
 1. Download and install the most recent version of [Android Studio](https://developer.android.com/studio/index.html) for your platform
- - No extra configurations are needed besides the Android SDK.
+ - While downloading, make sure to download the relevant SDKs for Lollipop and Marshmallow
 2. Make sure `git` is available on your platform.
  - Ubuntu: `sudo apt-get install git`
  - Mac: `sudo easy_install git`
