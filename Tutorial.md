@@ -7,6 +7,7 @@
  - Ubuntu: `sudo apt-get install git`
  - Mac: `sudo easy_install git`
  - [Windows](https://git-scm.com/download/win)
+3. [Enable developer mode on your device](http://www.syncios.com/blog/enable-developer-optionsusb-debugging-mode-on-devices-with-android-4-2-jelly-bean/). This is necessary in order to run the app on your tablet.
 
 ### Download the Repository
 1. In the command line, clone this project into the desired directory: `cd /your/directory/; git clone https://github.com/codekansas/FpaaApp`
