@@ -19,6 +19,9 @@
 2. The values of `DAC_ADC_LOCATION` and `LPF_LOCATION` refer to the locations on the web where the configuration files for your particular board can be found. Create your own configuration files and upload the zipped files somewhere on the web (I am using Github), then change these values to point to your files.
 3. When you next build the project and run on your Android device, the programming files for your board will be downloaded from the location you specified, then programmed accordingly.
 
+### Troubleshooting
+- Make sure that you downloaded the correct SDK for Lollipop or Marshmallow: `SDK Manager > Select all downloaded > Apply`
+
 ## Running your own Programs
 
 The `DAC ADC` and `LPF` programs are run by the `views/DACADCView.java` and `views/LPFView.java` files respectively. Inspect these files to see what they are doing. They are broken up into several parts:
