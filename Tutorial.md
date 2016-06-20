@@ -26,8 +26,7 @@
   - Go to the settings menu, and scroll down to "About phone." Tap it.
   - Scroll down to the bottom again, where you see "Build number."
   - Tap it seven (7) times.
-- Make sure the fpaaapp has the required permission to store data. For this go to Settings-->Apps-->FpaaApp--> Permissions(Storage)
-
+- Make sure the FpaaApp has the required permission to store data. For this go to `Settings > Apps > FpaaApp > Permissions (Storage)`
 
 ## Running your own Programs
 
